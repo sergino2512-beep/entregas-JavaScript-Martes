@@ -10,30 +10,35 @@ arreglos, objetos y métodos de JavaScript.
 
 ## Ejecución
 
+```bash
 npm start
-
-## Pruebas del proyecto guiado
-
-npm run test:guiado
-
-## Pruebas de todos los proyectos
-
-npm test
+```
 
 ## Estructura
 
-- src/datos.js: datos de prueba
-- src/analizador.js: funciones de negocio
-- src/main.js: coordinación de la aplicación
-- tests/: pruebas automatizadas
+- `main.js`: coordinación de la aplicación y salida por consola
+- `src/datos.js`: datos de prueba
+- `src/analizador.js`: funciones de negocio
+
+## Funciones
+
+- `esGastoValido` / `validarGastos`: validación de entradas
+- `calcularTotal`: suma de todos los gastos
+- `calcularPromedio`: promedio de los gastos
+- `obtenerGastoMayor` / `obtenerGastoMenor`: gasto de mayor y menor valor
+- `filtrarPorCategoria`: gastos de una categoría
+- `calcularTotalesPorCategoria`: total agrupado por categoría
+- `obtenerCategoriaMasCostosa`: categoría con mayor total
+- `buscarGastoPorId`: búsqueda de un gasto por su id
 
 ## Resultados esperados
 
-- Total: 2040000 COP
-- Promedio: 255000 COP
-- Categoría más costosa: vivienda
-- Gasto mayor: Arriendo
-- Gasto menor: Almuerzo
+- Total: $1.650.000 COP
+- Promedio: $183.333,333 COP
+- Gasto mayor: Tecnología ($300.000)
+- Gasto menor: Entretenimiento ($100.000)
+- Categoría más costosa: Tecnología ($300.000)
+- Gasto con id 7: Tecnología
 
 ## Buenas prácticas
 
@@ -42,4 +47,3 @@ npm test
 - Validación de entradas
 - Uso de import y export
 - Evitar mutaciones innecesarias
-- Pruebas automatizadas
